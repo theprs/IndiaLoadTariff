@@ -1,0 +1,7 @@
+feat: add data ingestion pipeline for IndiaLoadTariff
+
+- database: add TimescaleDB schema with hypertable and compression
+- validation: implement DataValidator for missing values, outliers, and continuity
+- ingestion: add CSV loader with pandas and error handling
+- api: add FastAPI endpoint for historical data retrieval
+- tests: add unit tests for data validation logic
